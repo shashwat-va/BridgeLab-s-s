@@ -1,6 +1,6 @@
 def hello():
     print('Hello, World!')
-    print('Welcome to the app!')
+    print('Welcome to version 1.1!')
 
 def goodbye():
     print('Goodbye!')
